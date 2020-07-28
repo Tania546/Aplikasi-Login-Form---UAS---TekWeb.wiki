@@ -76,4 +76,17 @@ Selanjutnya buka file pada `application > controller > api.php` , seperti gambar
 
 ![image](https://user-images.githubusercontent.com/62320821/88680507-c56f9300-d11a-11ea-9649-0b7de46a73f9.png)
 
+### Menambahkan data baru 
+Buka Kembali file `api.service.ts` dan tambahkan kode menjadi seperti di bawah ini :
 
+![image](https://user-images.githubusercontent.com/62320821/88682119-84787e00-d11c-11ea-90ce-c26fda2ff730.png)
+
+Buka file `tambah-alamat.component.ts`
+
+![image](https://user-images.githubusercontent.com/62320821/88682170-92c69a00-d11c-11ea-800b-df985e97bfa7.png)
+
+Kemudian buka file tambah-alamat.component.html
+
+![image](https://user-images.githubusercontent.com/62320821/88682357-c9041980-d11c-11ea-9243-c6133a8a179e.png)
+
+## Hasil nya :
