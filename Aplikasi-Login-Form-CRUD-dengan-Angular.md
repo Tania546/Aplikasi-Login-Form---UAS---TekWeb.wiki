@@ -85,7 +85,7 @@ Buka file `tambah-alamat.component.ts`
 
 ![image](https://user-images.githubusercontent.com/62320821/88682170-92c69a00-d11c-11ea-800b-df985e97bfa7.png)
 
-Kemudian buka file tambah-alamat.component.html
+Kemudian buka file `tambah-alamat.component.html`
 
 ![image](https://user-images.githubusercontent.com/62320821/88682357-c9041980-d11c-11ea-9243-c6133a8a179e.png)
 
@@ -108,7 +108,7 @@ Kemudian buka file tambah-alamat.component.html
 
 ![image](https://user-images.githubusercontent.com/62320821/88685593-4bdaa380-d120-11ea-8d17-aecf7311af7e.png)
 
-###Hapus data :
+### Hapus data :
 
 ![image](https://user-images.githubusercontent.com/62320821/88685634-572dcf00-d120-11ea-9d97-9340745cf311.png)
  
