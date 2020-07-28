@@ -90,3 +90,25 @@ Kemudian buka file tambah-alamat.component.html
 ![image](https://user-images.githubusercontent.com/62320821/88682357-c9041980-d11c-11ea-9243-c6133a8a179e.png)
 
 ## Hasil nya :
+### Halaman Login :
+
+![image](https://user-images.githubusercontent.com/62320821/88685380-16ce5100-d120-11ea-97cb-e3fb2e61281a.png)
+
+### Berhasil masuk ke halaman Login :
+
+![image](https://user-images.githubusercontent.com/62320821/88685445-251c6d00-d120-11ea-803d-e6991a425ad7.png)
+
+### Tambah Data :
+
+![image](https://user-images.githubusercontent.com/62320821/88685484-306f9880-d120-11ea-91f6-c950ff539f35.png)
+
+### Edit data :
+
+![image](https://user-images.githubusercontent.com/62320821/88685550-3ebdb480-d120-11ea-81b3-3d857b6e0892.png)
+
+![image](https://user-images.githubusercontent.com/62320821/88685593-4bdaa380-d120-11ea-8d17-aecf7311af7e.png)
+
+###Hapus data :
+
+![image](https://user-images.githubusercontent.com/62320821/88685634-572dcf00-d120-11ea-9d97-9340745cf311.png)
+ 
